@@ -1,2 +1,2 @@
-* [this tutorial](http://metalmatze.de/blog/deploying-a-website-with-git-on-uberspace) helps with deploying to uberspace
+* [this tutorial](https://matthiasloibl.com/posts/deploying-a-website-with-git-on-uberspace/) helps with deploying to uberspace
 * [this tutorial](https://stefanzweifel.io/posts/gandi-and-uberspace/) helps with setting up all the Gandi stuff
